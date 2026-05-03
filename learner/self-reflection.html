@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Self-Reflection | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Self-Reflection | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="learner"></div><div class="dash-main">
+  <div class="dash-hero"><span class="eyebrow">Self-reflection</span><h1>Explain what you learned.</h1><p>This written activity is separate from quizzes. It starts as pending until a faculty champion reviews and grades it.</p></div>
+  <form class="form-box" data-reflection-form><span class="eyebrow">Draft and submit</span><h2>Basic Computer Literacy Reflection</h2><div class="v6-content-block"><h3>Prompt</h3><p>Describe one computer skill you learned and explain how you can use it at home, school, work, or in your community. Include an example.</p></div><div class="field"><label for="reflectionText">Your answer</label><textarea id="reflectionText" data-word-source placeholder="Write at least 150 words. You can save a draft before submitting."></textarea><div class="word-meter"><span>Minimum requirement: <strong>150 words</strong></span><span><strong data-word-count>0</strong> words</span></div></div><div class="draft-toolbar"><button class="btn btn-ghost" type="button" data-save-draft="reflection" data-source="textarea">Save Draft</button><button class="btn btn-gold">Submit for Review</button><a class="btn btn-ghost" href="self-reflection-status.html">View Status</a></div></form>
+</div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('learner'))</script>
+</body>
+</html>

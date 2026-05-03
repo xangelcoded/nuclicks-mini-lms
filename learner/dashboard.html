@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Learner Dashboard | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Learner Dashboard | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="learner"></div><div class="dash-main">
+  <div class="dash-hero"><span class="eyebrow">Learner dashboard</span><h1>Welcome back, Aira Santos.</h1><p>Continue your Basic Computer Literacy path. Your next tasks are the quiz, self-reflection, and final project submission.</p><div class="hero-actions"><a class="btn btn-gold" href="course-content.html">Continue Lesson</a><a class="btn btn-ghost" href="assessment.html">Take Quiz</a><a class="btn btn-ghost" href="profile.html">View Portfolio</a></div></div>
+  <div class="stats"><div class="stat"><b>72%</b><span>Course Progress</span></div><div class="stat"><b>4</b><span>Modules Opened</span></div><div class="stat"><b>1</b><span>Reflection Pending</span></div><div class="stat"><b>2</b><span>Badges Earned</span></div></div>
+  <section id="journey" class="card center-card"><span class="eyebrow">Interactive learner journey</span><h2>Register to certificate journey</h2><p>Each step shows what the learner must complete before receiving a verified NUCLICKS certificate.</p><div data-journey data-current="4"></div></section>
+  <div class="v6-learning-grid"><div class="card"><span class="eyebrow">Current module</span><h2>Module 3: File Management</h2><p>Learn how to create folders, name files clearly, copy and move files, and prepare outputs for submission.</p><div class="progress"><span style="width:72%"></span></div><div class="v6-lesson-list"><div class="v6-lesson"><span class="v6-lesson-number">01</span><div><h3>Folders and File Names</h3><p>Create clear folders and use meaningful filenames.</p></div><span class="status completed">Done</span></div><div class="v6-lesson"><span class="v6-lesson-number">02</span><div><h3>Copy, Move, Rename, Delete</h3><p>Practice common file actions safely.</p></div><span class="status pending">Current</span></div><div class="v6-lesson"><span class="v6-lesson-number">03</span><div><h3>Backups and Submission</h3><p>Prepare a project output and backup copy.</p></div><span class="status pending">Next</span></div></div><div class="hero-actions"><a class="btn btn-gold" href="course-content.html">Open Lesson</a><a class="btn btn-ghost" href="modules.html">View Modules</a></div></div>
+  <aside class="card"><span class="eyebrow">Next requirements</span><h2>Finish these to unlock recognition</h2><div class="module-list"><div class="module-item"><b>Assessment</b><span class="status pending">Ready</span></div><div class="module-item"><b>Self-Reflection Essay</b><span class="status pending">Draft Available</span></div><div class="module-item"><b>Final Project</b><span class="status under-review">Under Review</span></div><div class="module-item"><b>Certificate</b><span class="status pending">Locked</span></div></div></aside></div>
+  <div class="grid grid-2"><div class="card"><h2>Empty State Preview</h2><div data-skeleton data-empty-title="No new certificates yet." data-empty-body="Complete all course requirements to unlock your next certificate."></div></div><div class="card"><h2>Badge Wallet</h2><p>Your badges include verification IDs and evidence from quiz, reflection, and project completion.</p><div class="module-list"><div class="module-item"><b>Basic Computer Literacy Badge</b><span class="status completed">Earned</span></div><div class="module-item"><b>Digital Citizenship Badge</b><span class="status completed">Earned</span></div></div><div class="hero-actions"><a class="btn btn-gold" href="badge-wallet.html">Open Badge Wallet</a></div></div></div>
+</div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('learner'))</script>
+</body>
+</html>

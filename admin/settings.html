@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - community computer literacy learning management system." />
+  <meta name="theme-color" content="#061533" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <title>System Settings | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="admin"></div><div class="dash-main"><div class="dash-hero"><span class="eyebrow">Settings</span><h1>Maintain platform settings.</h1></div><div class="grid grid-2"><div class="card"><h2>Brand Settings</h2><p>Replace PNG files in assets/images to update logos, backgrounds, icons, badges, and course images.</p><div class="code">assets/images/logo.png
+assets/images/hero-bg.png
+assets/images/dashboard-bg.png</div></div><div class="card"><h2>Data Settings</h2><p>Frontend sample data is stored in browser localStorage for demo only.</p><button class="btn btn-gold" onclick="localStorage.clear();NUCLICKS.toast('Sample data reset.')">Reset Sample Data</button></div></div></div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+
+
+<script src="../js/ux-v6-real-rebuild.js"></script>
+</body>
+</html>

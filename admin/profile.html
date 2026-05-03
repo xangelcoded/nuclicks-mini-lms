@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - community computer literacy learning management system." />
+  <meta name="theme-color" content="#061533" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <title>Admin Profile | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="admin"></div><div class="dash-main"><div class="dash-hero"><div class="role-banner"><div><span class="eyebrow">Account Profile</span><h1>Manage your administrator account.</h1><p>Maintain administrator details, program support contact, notification preferences, and access notes.</p></div><span class="badge gold" data-profile-display-role>Admin</span></div></div><div class="profile-grid"><aside class="card profile-card"><img class="profile-avatar" data-profile-avatar src="../assets/images/avatar-learner.png" alt="Profile avatar"><h2 data-profile-display-name>NUCLICKS User</h2><p>Keep your contact details, learning preferences, and account information updated for program monitoring and support.</p><div class="profile-meta"><div><span>Role</span><b data-profile-display-role>Admin</b></div><div><span>Status</span><b>Approved</b></div><div><span>Last Updated</span><b data-profile-updated>Not yet updated</b></div></div><div class="security-note"><b>Account security</b><p>Use a strong password and keep your email address active for notifications, feedback, and certificate updates.</p></div></aside><div class="grid"><div class="stats"><div class="stat"><b>2</b><br>Pending Users<p>Need approval</p></div><div class="stat"><b>4</b><br>Courses<p>Published tracks</p></div><div class="stat"><b>9</b><br>Reports<p>Available report types</p></div><div class="stat"><b>Ready</b><br>System Status<p>Frontend deployable</p></div></div><form class="form-box" data-profile-form><h2>Personal Information</h2><div class="form-row"><div class="field"><label>Full Name</label><input data-profile-name required></div><div class="field"><label>Email Address</label><input data-profile-email type="email" required></div><div class="field"><label>Contact Number</label><input data-profile-contact placeholder="Example: 09XX XXX XXXX"></div><div class="field"><label>Community / Office</label><input data-profile-community placeholder="Barangay, class, department, or office"></div><div class="field"><label>Role</label><input data-profile-role disabled></div><div class="field"><label>Approval Status</label><input data-profile-status disabled></div></div><div class="field"><label>Learning Focus / Assigned Responsibility</label><input data-profile-focus placeholder="Example: computer literacy, class facilitation, system administration"></div><div class="field"><label>Support Notes</label><textarea data-profile-notes rows="4" placeholder="Accessibility needs, learning goals, or program notes"></textarea></div><h2>Notification Preferences</h2><label class="check-row"><input type="checkbox" checked> Email me about account approval, feedback, and certificate updates.</label><label class="check-row"><input type="checkbox" checked> Notify me about reflection and final project status changes.</label><div class="profile-actions"><button class="btn btn-gold">Save Profile</button><button class="btn btn-ghost" type="button" onclick="location.reload()">Cancel Changes</button></div></form><div class="card"><h2>Password and Access</h2><div class="form-row"><div class="field"><label>New Password</label><input type="password" placeholder="Enter new password"></div><div class="field"><label>Confirm Password</label><input type="password" placeholder="Confirm new password"></div></div><button class="btn btn-blue" onclick="NUCLICKS.toast('Password change saved for frontend preview.')">Update Password</button></div></div></div></div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('admin'))</script>
+
+<script src="../js/ux-v6-real-rebuild.js"></script>
+</body>
+</html>

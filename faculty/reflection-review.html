@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Reflection Review | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Reflection Review | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="faculty"></div><div class="dash-main"><div class="dash-hero"><span class="eyebrow">Review queue</span><h1>Grade self-reflections with a clear rubric.</h1><p>Review learner writing, enter scores, send feedback, request revision, or mark the submission as graded.</p></div><div class="grid grid-2"><section class="card"><span class="eyebrow">Learner submission</span><h2>Aira Santos</h2><p><strong>Course:</strong> Basic Computer Literacy</p><div class="v6-content-block"><h3>Reflection Answer</h3><p>I learned how to organize files using folders and clear names. This is useful because I can easily find school documents, family records, and community files. I will create folders for each topic and add the date and activity name to every file. I also learned that backups are important because one copy can be lost or deleted.</p></div><span class="status pending">Pending Review</span></section><section class="form-box"><span class="eyebrow">Rubric scoring</span><h2>Self-reflection rubric</h2><div class="rubric-grid"><div class="rubric-row"><span>Completeness</span><input type="number" value="28" max="30"></div><div class="rubric-row"><span>Correct use of digital tools</span><input type="number" value="23" max="25"></div><div class="rubric-row"><span>Organization and clarity</span><input type="number" value="14" max="15"></div><div class="rubric-row"><span>Reflection and explanation</span><input type="number" value="9" max="10"></div></div><div class="field"><label>Faculty feedback</label><textarea placeholder="Write constructive feedback for the learner...">Good explanation. Add one more specific example of how you will use backups.</textarea></div><div class="hero-actions"><button class="btn btn-ghost" onclick="NUCLICKS.toast('Marked as reviewed.')">Mark Reviewed</button><button class="btn btn-ghost" onclick="NUCLICKS.toast('Revision requested.')">Request Revision</button><button class="btn btn-gold" onclick="NUCLICKS.toast('Marked as graded.')">Mark as Graded</button></div></section></div><section class="table-wrap"><h2>Pending Submissions</h2><table><thead><tr><th>Learner</th><th>Course</th><th>Type</th><th>Status</th><th>Score</th><th>Action</th></tr></thead><tbody><tr><td>Aira Santos</td><td>Basic Computer Literacy</td><td>Self-Reflection</td><td><span class="status pending">Pending</span></td><td>-</td><td><button class="btn btn-gold">Review</button></td></tr><tr><td>Ben Dela Cruz</td><td>Digital Citizenship</td><td>Self-Reflection</td><td><span class="status needs-revision">Needs Revision</span></td><td>-</td><td><button class="btn btn-gold">Review</button></td></tr></tbody></table></section></div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('faculty'))</script>
+</body>
+</html>

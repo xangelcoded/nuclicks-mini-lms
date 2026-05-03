@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Admin Dashboard | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Admin Dashboard | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="admin"></div><div class="dash-main"><div class="dash-hero"><span class="eyebrow">Admin command center</span><h1>Monitor NUCLICKS program performance.</h1><p>Track approvals, completion, assessments, reflections, final projects, certificates, surveys, and faculty review activity.</p><div class="hero-actions"><a class="btn btn-gold" href="reports.html">Open Reports</a><a class="btn btn-ghost" href="user-approval.html">Review Approvals</a></div></div><div class="stats"><div class="stat"><b>500+</b><span>Total Learners</span></div><div class="stat"><b>12</b><span>Pending Approvals</span></div><div class="stat"><b>92%</b><span>Completion Rate</span></div><div class="stat"><b>400</b><span>Certificates Issued</span></div></div><section id="analytics" class="card"><span class="eyebrow">Program analytics</span><h2>Live dashboard preview</h2><div class="grid grid-3"><div class="v6-card"><h3>Pending Reflections</h3><b style="font-size:2.2rem;color:var(--nu-gold)">18</b><div class="chart-bar"><i style="width:58%"></i></div><p>Faculty review queue</p></div><div class="v6-card"><h3>Pending Final Projects</h3><b style="font-size:2.2rem;color:var(--nu-gold)">9</b><div class="chart-bar"><i style="width:38%"></i></div><p>Submission review queue</p></div><div class="v6-card"><h3>Survey Satisfaction</h3><b style="font-size:2.2rem;color:var(--nu-gold)">4.8/5</b><div class="chart-bar"><i style="width:96%"></i></div><p>Learner feedback average</p></div><div class="v6-card"><h3>Average Quiz Score</h3><b style="font-size:2.2rem;color:var(--nu-gold)">91%</b><div class="chart-bar"><i style="width:91%"></i></div><p>Assessment performance</p></div><div class="v6-card"><h3>Most Active Course</h3><b style="font-size:1.5rem;color:var(--nu-gold)">Basic Computer Literacy</b><div class="chart-bar"><i style="width:92%"></i></div><p>Highest engagement</p></div><div class="v6-card"><h3>Faculty Activity</h3><b style="font-size:2.2rem;color:var(--nu-gold)">87%</b><div class="chart-bar"><i style="width:87%"></i></div><p>Reviewed this cycle</p></div></div></section><div class="grid grid-2"><section class="card"><h2>Course Activity</h2><div class="module-list"><div class="module-item"><b>Basic Computer Literacy</b><span><div class="mini-bar"><i style="width:92%"></i></div>92%</span></div><div class="module-item"><b>Digital Citizenship</b><span><div class="mini-bar"><i style="width:78%"></i></div>78%</span></div><div class="module-item"><b>Internet and Email Basics</b><span><div class="mini-bar"><i style="width:71%"></i></div>71%</span></div></div></section><section class="card"><h2>Audit Log Preview</h2><div class="module-list"><div class="module-item"><b>Admin approved learner account</b><span>Today</span></div><div class="module-item"><b>Faculty graded reflection</b><span>Today</span></div><div class="module-item"><b>Certificate issued</b><span>Yesterday</span></div></div></section></div></div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('admin'))</script>
+</body>
+</html>

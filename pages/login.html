@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - community computer literacy learning management system." />
+  <meta name="theme-color" content="#061533" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <title>Login | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="page-hero"><div class="container"><span class="eyebrow">Secure Login</span><h1>Open your NUCLICKS workspace.</h1><p class="lead">Access the correct dashboard for your account role: learner, faculty/champion, or administrator.</p></div></section><section class="section"><div class="container grid grid-2"><div class="card"><h2>Choose your workspace</h2><p>After sign in, the header and dashboard navigation automatically change based on the authenticated user role.</p><div class="feature-list" style="grid-template-columns:1fr"><span>Learners continue courses and submit requirements</span><span>Faculty review work, create classes, and send feedback</span><span>Administrators approve accounts and monitor the program</span></div></div><form class="form-box" onsubmit="NUCLICKS.handleLogin(event)"><h2>Account Login</h2><div class="field"><label>Email Address</label><input id="loginEmail" type="email" autocomplete="username" required></div><div class="field"><label>Password</label><input id="loginPassword" type="password" autocomplete="current-password" required></div><div class="quick-login"><button type="button" class="btn btn-ghost btn-small" onclick="NUCLICKS.fillLogin('learner')">Learner</button><button type="button" class="btn btn-ghost btn-small" onclick="NUCLICKS.fillLogin('faculty')">Faculty</button><button type="button" class="btn btn-ghost btn-small" onclick="NUCLICKS.fillLogin('admin')">Admin</button></div><button class="btn btn-gold">Login Securely</button><a class="btn btn-light" href="register.html">Create Account</a></form></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+
+
+<script src="../js/ux-v6-real-rebuild.js"></script>
+</body>
+</html>

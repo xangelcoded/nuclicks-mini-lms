@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Assessment | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Assessment | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="learner"></div><div class="dash-main">
+  <div class="dash-hero"><span class="eyebrow">Assessment</span><h1>Basic Computer Literacy Quiz</h1><p>Answer each question based on the lesson. Passing this assessment unlocks the self-reflection step.</p></div>
+  <form class="card" data-quiz-form><span class="eyebrow">8-question sample quiz</span><h2>Check your understanding</h2><p>Select the best answer. This frontend preview calculates a score and shows explanations after submission.</p>
+    <div class="v6-quiz-card"><h3>1. Which device is mainly used to type letters and numbers?</h3><label class="v6-option"><input type="radio" name="q0" value="0"> Monitor</label><label class="v6-option"><input type="radio" name="q0" value="1"> Keyboard</label><label class="v6-option"><input type="radio" name="q0" value="2"> Speaker</label><label class="v6-option"><input type="radio" name="q0" value="3"> Router</label></div>
+    <div class="v6-quiz-card"><h3>2. What is the main purpose of folders?</h3><label class="v6-option"><input type="radio" name="q1" value="0"> To make files disappear</label><label class="v6-option"><input type="radio" name="q1" value="1"> To organize related files</label><label class="v6-option"><input type="radio" name="q1" value="2"> To slow the computer</label><label class="v6-option"><input type="radio" name="q1" value="3"> To replace passwords</label></div>
+    <div class="v6-quiz-card"><h3>3. Which shortcut is commonly used to save a file?</h3><label class="v6-option"><input type="radio" name="q2" value="0"> Ctrl + X</label><label class="v6-option"><input type="radio" name="q2" value="1"> Ctrl + S</label><label class="v6-option"><input type="radio" name="q2" value="2"> Alt + F4</label><label class="v6-option"><input type="radio" name="q2" value="3"> Ctrl + P</label></div>
+    <div class="v6-quiz-card"><h3>4. Which filename is best for a submitted activity?</h3><label class="v6-option"><input type="radio" name="q3" value="0"> new.docx</label><label class="v6-option"><input type="radio" name="q3" value="1"> finalfinal.docx</label><label class="v6-option"><input type="radio" name="q3" value="2"> 2026-04-File-Management-Aira-Santos.docx</label><label class="v6-option"><input type="radio" name="q3" value="3"> untitled</label></div>
+    <div class="hero-actions"><button class="btn btn-gold">Submit Quiz</button><a class="btn btn-ghost" href="course-content.html">Review Lesson</a></div>
+  </form>
+</div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('learner'))</script>
+</body>
+</html>

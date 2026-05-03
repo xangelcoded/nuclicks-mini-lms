@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Final Project | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Final Project | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="learner"></div><div class="dash-main"><div class="dash-hero"><span class="eyebrow">Final project</span><h1>Organized Digital Folder Portfolio</h1><p>Submit evidence that you can create a clean folder structure, use proper file names, and explain your organization system.</p></div><form class="form-box" data-project-form><span class="eyebrow">Project submission</span><h2>Submit your output</h2><div class="v6-content-block"><h3>Project requirements</h3><ol class="v6-step-list"><li>Create subfolders for Lessons, Activities, Reflection, Final Project, and Certificate.</li><li>Save at least three sample files with clear filenames.</li><li>Take a screenshot of the folder structure.</li><li>Write a short explanation of how your files are organized.</li></ol></div><div class="form-row"><div class="field"><label>Upload file</label><input type="file" accept=".png,.jpg,.jpeg,.pdf,.doc,.docx,.xlsx"></div><div class="field"><label>Google Drive link</label><input placeholder="https://drive.google.com/..." /></div><div class="field"><label>GitHub repository link</label><input placeholder="https://github.com/username/project" /></div><div class="field"><label>Project title</label><input value="Organized Folder Portfolio" /></div></div><div class="field"><label>Notes for faculty</label><textarea data-word-source placeholder="Explain what you created and what skill you practiced."></textarea><div class="word-meter"><span>Suggested: <strong>80+ words</strong></span><span><strong data-word-count>0</strong> words</span></div></div><div class="draft-toolbar"><button class="btn btn-ghost" type="button" data-save-draft="final-project" data-source="textarea">Save Project Draft</button><button class="btn btn-gold">Submit for Review</button><a class="btn btn-ghost" href="final-project-status.html">View Status</a></div></form></div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('learner'))</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Learner Profile | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Learner Profile | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="learner"></div><div class="dash-main"><div class="dash-hero"><span class="eyebrow">Learner portfolio</span><h1>Aira Santos digital skills profile.</h1><p>Edit account details, view course progress, badges, certificates, projects, feedback, and skills gained.</p></div><div class="grid grid-2"><form class="form-box" data-profile-form><span class="eyebrow">Editable account</span><h2>Personal information</h2><div class="form-row"><div class="field"><label>Full Name</label><input data-profile-name value="Aira Santos"></div><div class="field"><label>Email Address</label><input data-profile-email value="learner@nuclicks.edu"></div><div class="field"><label>Contact Number</label><input data-profile-contact value="0917 100 2026"></div><div class="field"><label>Community</label><input data-profile-community value="Brgy. 3, Lipa City"></div><div class="field"><label>Role</label><input data-profile-role value="Learner" disabled></div><div class="field"><label>Approval Status</label><input data-profile-status value="Approved" disabled></div></div><div class="field"><label>Learning Goal</label><textarea data-profile-notes>I want to improve computer basics, file organization, internet use, and productivity tools.</textarea></div><div class="profile-actions"><button class="btn btn-gold">Save Profile</button><button type="button" class="btn btn-ghost" onclick="NUCLICKS.toast('Changes cancelled for frontend preview.')">Cancel</button></div></form><aside class="card"><span class="eyebrow">Learning portfolio</span><h2>Progress summary</h2><div class="module-list"><div class="module-item"><b>Enrolled Courses</b><span>4</span></div><div class="module-item"><b>Completed Courses</b><span>2</span></div><div class="module-item"><b>Earned Badges</b><span>2</span></div><div class="module-item"><b>Certificates</b><span>1 verified</span></div><div class="module-item"><b>Final Projects</b><span>1 under review</span></div></div></aside></div><div class="grid grid-3"><div class="card"><h2>Skills Gained</h2><p>Computer parts, desktop navigation, keyboard shortcuts, file management, backups, and safe project submission.</p></div><div class="card"><h2>Feedback History</h2><p>Faculty note: Good organization. Add one more example of backup storage in your reflection.</p></div><div class="card"><h2>Certificate</h2><p>Basic Computer Literacy certificate is ready for verification and printing.</p><a class="btn btn-gold" href="../pages/verify-certificate.html">Verify Certificate</a></div></div></div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('learner'))</script>
+</body>
+</html>

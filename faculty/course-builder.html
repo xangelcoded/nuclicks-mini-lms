@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUCLICKS Mini LMS - university-grade community computer literacy learning platform." />
+  <meta name="theme-color" content="#071735" />
+  <meta property="og:title" content="Course Builder | NUCLICKS Mini LMS" />
+  <meta property="og:description" content="NUCLICKS Mini LMS supports self-paced lessons, quizzes, reflections, projects, certificates, badges, and faculty review." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/images/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Course Builder | NUCLICKS Mini LMS</title>
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/ux-v5-final.css" />
+  <link rel="stylesheet" href="../css/ux-v6-real-rebuild.css" />
+</head>
+<body data-root="../">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div data-nav></div>
+<main id="main"><section class="dash"><div class="dash-layout"><div data-sidebar="faculty"></div><div class="dash-main"><div class="dash-hero"><span class="eyebrow">Learning Path Builder</span><h1>Build a guided computer literacy course.</h1><p>Arrange modules, lesson pages, quizzes, reflections, final projects, and certificate rules in a clear learner journey.</p><div class="hero-actions"><button class="btn btn-gold" onclick="NUCLICKS.toast('Learning path draft saved.')">Save Learning Path</button><button class="btn btn-ghost" onclick="NUCLICKS.toast('Preview opened for frontend demo.')">Preview Learner View</button></div></div><div class="builder-board"><section class="card"><span class="eyebrow">Course outline</span><h2>Basic Computer Literacy</h2><div class="builder-module"><h3>Module 1: Computer Basics</h3><div class="builder-item"><div><b>Video Lesson: Parts of a Computer</b><br><small>5 minutes • published</small></div><span class="status completed">Lesson</span></div><div class="builder-item"><div><b>Reading Page: Turning the Computer On and Off</b><br><small>Beginner guide • published</small></div><span class="status completed">Reading</span></div><div class="builder-item"><div><b>Quiz: Computer Basics Check</b><br><small>6 questions • 75% passing</small></div><span class="status pending">Quiz</span></div><div class="builder-item"><div><b>Reflection: What skill did you learn?</b><br><small>150-word minimum • faculty graded</small></div><span class="status pending">Reflection</span></div></div><div class="builder-module"><h3>Module 2: Keyboard and Mouse Skills</h3><div class="builder-item"><div><b>Video Lesson: Mouse Actions</b><br><small>Click, right-click, drag, drop</small></div><span class="status completed">Video</span></div><div class="builder-item"><div><b>Downloadable File: Shortcut Practice Sheet</b><br><small>PDF resource</small></div><span class="status completed">File</span></div></div><div class="builder-module"><h3>Completion Rules</h3><div class="builder-item"><div><b>Certificate Rule</b><br><small>Lessons complete + quiz passed + reflection graded + project approved</small></div><span class="status pending">Rule</span></div></div></section><aside class="card"><span class="eyebrow">Add content</span><h2>Content Types</h2><div class="content-type-grid"><button class="content-type-card"><span>▶</span><b>Video Lesson</b><small>Embed or upload video</small></button><button class="content-type-card"><span>📄</span><b>Reading Page</b><small>Text lesson content</small></button><button class="content-type-card"><span>⬇</span><b>Downloadable File</b><small>PDF, DOCX, XLSX</small></button><button class="content-type-card"><span>?</span><b>Quiz</b><small>Auto-scored assessment</small></button><button class="content-type-card"><span>✍</span><b>Self-Reflection</b><small>Essay reviewed by faculty</small></button><button class="content-type-card"><span>★</span><b>Final Project</b><small>File or link submission</small></button><button class="content-type-card"><span>🔗</span><b>External Link</b><small>Drive, Docs, websites</small></button><button class="content-type-card"><span>☑</span><b>Survey</b><small>Program evaluation</small></button><button class="content-type-card"><span>🏅</span><b>Certificate Rule</b><small>Recognition settings</small></button></div></aside></div></div></div></section></main>
+<div id="modalRoot" class="modal-backdrop" aria-hidden="true"></div>
+<div data-footer></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/ux-v5-content.js"></script>
+<script src="../js/ux-v6-real-rebuild.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>NUCLICKS.requireRole('faculty'))</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "check": "node --check js/main.js && node --check js/data.js && node --check js/ux-v5-content.js && node --check js/ux-v6-real-rebuild.js && node scripts/check-links.js"
+  },
+  "devDependencies": {}
+}
